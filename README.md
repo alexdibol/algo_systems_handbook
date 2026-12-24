@@ -1,4 +1,4 @@
-# ALGORITHMIC TRADING SYSTEMS LAB
+# ALGORITHMIC TRADING SYSTEMS
 
 ## Five Agentic Architectures Across Equities, Oil Futures, FX Carry, Credit, and Volatility
 
