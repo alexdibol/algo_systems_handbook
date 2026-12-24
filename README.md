@@ -1,4 +1,4 @@
-# AGENTIC ALGORITHMIC TRADING SYSTEMS
+# AGENTIC ALGO TRADING SYSTEMS
 
 ## Five Agentic Architectures Across Equities, Oil Futures, FX Carry, Credit, and Volatility
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-This repository contains the **Algorithmic Trading Systems Lab**, a research and implementation collection built around five governance-first agentic trading architectures.
+**Agentic Algo Trading Systems** brings together five market studies of trading architectures that include one or more large language model (LLM) agents. The agents interpret validated evidence, challenge proposed actions or prepare reports within defined roles. Deterministic calculations, risk limits and human approval remain authoritative.
 
 The repository includes:
 
@@ -26,13 +26,13 @@ The five papers cover:
 
 The purpose of the Lab is to show that algorithmic trading is not merely a matter of prediction, signal generation, or backtested performance. A serious trading system is a designed institutional architecture. It must preserve data lineage, make assumptions explicit, bound the role of agents, expose its gates to inspection, produce auditable outputs, and keep final recommendations subject to human accountability.
 
-The Lab therefore treats algorithmic trading as a problem of **governed system design**.
+The Lab therefore treats algorithmic trading as a problem of **governed system design**. The agentic component is central to that design. Each LLM agent receives structured evidence and an explicit mandate, produces reviewable outputs, and can abstain or escalate when the evidence or policy requires it.
 
 ---
 
 ## Why This Lab Matters
 
-The Algorithmic Trading Systems Lab is a fundamental piece in the learning ladder of algorithmic trading because it occupies the space between abstract theory and serious implementation.
+Agentic Algo Trading Systems is a fundamental piece in the learning ladder of algorithmic trading because it occupies the space between abstract theory and serious implementation.
 
 Many students and practitioners learn trading models as isolated techniques: a signal, a classifier, a backtest, a portfolio rule, or an optimization routine. Those tools are useful, but they are not enough. A trading system that cannot explain its evidence, preserve its assumptions, document its failures, survive stress tests, and generate reviewable artifacts is not yet an institutional system.
 
@@ -254,7 +254,7 @@ The repository is built around one central principle:
 
 These systems do not present generative AI as an autonomous trader. Instead, generative AI is used as a bounded interpretive layer inside a broader architecture of deterministic controls, statistical methods, audit logs, stress tests, and human review.
 
-The hard-coded components perform tasks that require precision and reproducibility. The statistical components infer regimes and uncertainty. The generative AI components interpret bounded evidence and draft readable explanations. The human reviewer remains responsible for approval, rejection, escalation, or revision.
+The hard-coded components perform tasks that require precision and reproducibility. The statistical components infer regimes and uncertainty. The LLM agents interpret bounded evidence, challenge assumptions and draft readable explanations. A system may use one agent or coordinate several specialised agents, with their inputs, outputs and permissions recorded for review. The human reviewer remains responsible for approval, rejection, escalation, or revision.
 
 ---
 

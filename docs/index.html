@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Algo Trading Systems | AI for Finance Lab</title>
-<meta name="description" content="Design and audit algorithmic trading systems across five markets with Alejandro Reynoso’s handbook, research papers and Colab notebooks.">
+<title>Agentic Algo Trading Systems | AI for Finance Lab</title>
+<meta name="description" content="Explore agentic algorithmic trading systems across five markets, with bounded LLM agents, deterministic controls and human review.">
 <style>
 :root{--navy:#071d35;--blue:#123f68;--ink:#152231;--muted:#607080;--paper:#f7f5ef;--gold:#c9a34c;--gold-soft:#e7d49a;--line:#d9d5ca}
 *{box-sizing:border-box}
@@ -67,11 +67,11 @@ footer a{color:var(--gold-soft)}a:focus-visible{outline:3px solid var(--gold);ou
 <header><div class="wrap"><a class="lab-brand" href="https://alexdibol.github.io/ai_finance_lab/" aria-label="AI for Finance Lab home"><img src="logo.webp" width="2048" height="405" alt="University of Cambridge, Judge Business School — AI for Finance Lab"></a></div></header>
 <main>
 <section class="hero"><div class="wrap">
-<h1>Algo Trading <em>Systems</em></h1>
-<p class="intro">A model says buy. What evidence supports the trade, what could stop it, and who takes responsibility? Design a system that can answer all three questions across five markets.</p>
+<h1>Agentic Algo Trading <em>Systems</em></h1>
+<p class="intro">Design trading systems that bring one or more LLM agents into a governed workflow. Across five markets, explore how agents interpret evidence and challenge decisions while deterministic risk controls and human reviewers retain authority.</p>
 <div class="tutorial-links"><a class="monograph-link" href="https://github.com/alexdibol/algo_systems_handbook/blob/main/handbook/HANDBOOK%20AGENTIC%20AGL%20SYSTEMS.pdf">Read the handbook (PDF) ↗</a><a class="monograph-link" href="#markets">Explore the five systems ↓</a></div>
 </div></section>
-<section class="journey wrap"><h2>From market evidence to human judgement</h2><div class="cards">
+<section class="journey wrap"><h2>From market evidence through LLM agents to human judgement</h2><div class="cards">
 <a class="card" href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/SURFACES.pdf"><span class="stage">01 · Trading surfaces</span><h3>Define the market</h3><p class="description">Choose the prices, relationships and risks that describe the trade. For oil futures, the shape of the curve tells you something a single price cannot.</p><span class="enter">Read the surfaces paper<span>↗</span></span></a><a class="card" href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/CONTRACTS.pdf"><span class="stage">02 · Algorithmic contracts</span><h3>Set the rules</h3><p class="description">Specify what each agent may read, calculate and recommend. Decide in advance which missing inputs or breached limits must halt the process.</p><span class="enter">Read the contracts paper<span>↗</span></span></a><a class="card" href="#review"><span class="stage">03 · Human oversight</span><h3>Audit the decision</h3><p class="description">Trace a recommendation back to its sources. Separate calculations from AI interpretation and identify the person who can approve, challenge or reject it.</p><span class="enter">Try the review exercise<span>↓</span></span></a>
 </div></section>
 <section class="study wrap" id="markets"><h2>Five markets, five system designs</h2><p>Start with the paper, then open the notebook in Colab. As you move between markets, identify which controls you can reuse and which assumptions you need to change.</p>
