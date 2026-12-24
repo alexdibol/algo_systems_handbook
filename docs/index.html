@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algo Trading Systems | AI for Finance Lab</title>
+<meta name="description" content="Design and audit algorithmic trading systems across five markets with Alejandro Reynoso’s handbook, research papers and Colab notebooks.">
+<style>
+:root{--navy:#071d35;--blue:#123f68;--ink:#152231;--muted:#607080;--paper:#f7f5ef;--gold:#c9a34c;--gold-soft:#e7d49a;--line:#d9d5ca}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,"Segoe UI",Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{background:#fff;border-bottom:2px solid var(--gold)}
+header .wrap{display:flex;justify-content:center;align-items:center;padding:14px 0}
+.lab-brand{display:block;width:min(720px,100%);line-height:0}
+.lab-brand img{display:block;width:100%;height:auto}
+.lab-brand:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.hero{background:linear-gradient(125deg,#071d35,#123f68);color:#fff;padding:68px 0 66px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:510px;height:510px;right:-170px;top:-240px;border:1px solid rgba(231,212,154,.24);border-radius:50%;box-shadow:0 0 0 75px rgba(201,163,76,.045),0 0 0 155px rgba(201,163,76,.024);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font:500 clamp(43px,6.5vw,78px)/1.06 Georgia,serif;letter-spacing:-.025em;margin:0 0 18px;max-width:1050px}
+.hero h1 em{font-style:normal;color:var(--gold-soft)}
+.intro{font:21px/1.55 Georgia,serif;color:#e0e8f0;max-width:920px;margin:0}
+.intro.proficiency{margin-top:17px;font:16px/1.7 Inter,"Segoe UI",Arial,sans-serif;color:#d5e1ed;max-width:920px}
+.journey{padding:47px 0 56px}
+.journey h2{font:500 clamp(27px,3.2vw,40px)/1.16 Georgia,serif;color:var(--navy);margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:inherit;border:1px solid var(--line);border-top:4px solid var(--gold);padding:26px;background:#fff;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 12px 25px rgba(7,29,53,.08)}
+.card:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.stage{font-size:12px;font-weight:800;letter-spacing:.12em;color:#886b28;text-transform:uppercase}
+.card h3{font:500 clamp(25px,2.6vw,33px)/1.18 Georgia,serif;color:var(--navy);margin:15px 0 10px}
+.subtitle{font:17px/1.45 Georgia,serif;color:var(--blue);margin:0 0 13px}
+.description{font-size:15px;color:#536578;margin:0 0 23px}
+.enter{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:15px;color:var(--navy);font-size:12px;letter-spacing:.055em;font-weight:800;text-transform:uppercase}
+.enter span{font-size:20px;color:#886b28;font-weight:500}
+.disclosure{border-top:1px solid var(--line);padding:32px 0 38px;color:var(--muted);font-size:13px;line-height:1.65}
+.disclosure h2{font:500 24px/1.3 Georgia,serif;color:var(--navy);margin:0 0 15px}
+.disclosure p{max-width:1050px;margin:0 0 12px}
+.disclosure p:last-child{margin-bottom:0}
+.disclosure strong{color:var(--ink)}
+footer{background:#041426;color:#cbd6e0;padding:25px 0;font-size:13px}
+@media(max-width:850px){.cards{grid-template-columns:1fr}.card{padding:23px}.journey{padding:42px 0}.hero{padding:55px 0}.card h3{margin-top:10px}}
+@media(max-width:480px){.wrap{width:calc(100% - 28px)}.hero .intro{font-size:18px}.hero h1{font-size:43px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+
+.monograph-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:24px;padding:12px 16px;border:1px solid var(--gold);background:var(--gold-soft);color:var(--navy);text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.monograph-link:hover{background:var(--gold)}
+.monograph-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tutorial-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.tutorial-links a{margin-top:0}
+
+.hero .intro{max-width:820px}.tutorial-links a+a{background:transparent;color:white}.tutorial-links a+a:hover{color:var(--navy);background:var(--gold-soft)}
+section{scroll-margin-top:24px}.study{padding-bottom:48px}.study h2,.bridge h2{font:500 clamp(29px,4vw,40px)/1.15 Georgia,serif;margin:0 0 16px;color:var(--navy)}
+.study>p{max-width:790px;color:#44586a;margin:0 0 24px}
+article,.bridge{display:grid;grid-template-columns:31% 1fr;gap:24px;padding:26px;background:white;border-bottom:1px solid var(--line)}
+article:first-of-type{border-top:4px solid var(--gold)}
+article h3{font:500 28px/1.18 Georgia,serif;margin:5px 0;color:var(--navy)}
+article p,.bridge p{margin:0 0 14px;color:#405469}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}
+main a:not([class]){color:var(--blue);text-underline-offset:4px}
+.links a:first-child,.links a:nth-child(2){font-weight:700}
+.bridge{background:#eeebdf;border-left:4px solid var(--gold);margin-bottom:44px}.bridge h2{font-size:31px}
+footer a{color:var(--gold-soft)}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:720px){article,.bridge{grid-template-columns:1fr;gap:8px;padding:20px}.hero h1{font-size:clamp(38px,10vw,55px)}}
+</style></head><body>
+<header><div class="wrap"><a class="lab-brand" href="https://alexdibol.github.io/ai_finance_lab/" aria-label="AI for Finance Lab home"><img src="logo.webp" width="2048" height="405" alt="University of Cambridge, Judge Business School — AI for Finance Lab"></a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>Algo Trading <em>Systems</em></h1>
+<p class="intro">A model says buy. What evidence supports the trade, what could stop it, and who takes responsibility? Design a system that can answer all three questions across five markets.</p>
+<div class="tutorial-links"><a class="monograph-link" href="https://github.com/alexdibol/algo_systems_handbook/blob/main/handbook/HANDBOOK%20AGENTIC%20AGL%20SYSTEMS.pdf">Read the handbook (PDF) ↗</a><a class="monograph-link" href="#markets">Explore the five systems ↓</a></div>
+</div></section>
+<section class="journey wrap"><h2>From market evidence to human judgement</h2><div class="cards">
+<a class="card" href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/SURFACES.pdf"><span class="stage">01 · Trading surfaces</span><h3>Define the market</h3><p class="description">Choose the prices, relationships and risks that describe the trade. For oil futures, the shape of the curve tells you something a single price cannot.</p><span class="enter">Read the surfaces paper<span>↗</span></span></a><a class="card" href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/CONTRACTS.pdf"><span class="stage">02 · Algorithmic contracts</span><h3>Set the rules</h3><p class="description">Specify what each agent may read, calculate and recommend. Decide in advance which missing inputs or breached limits must halt the process.</p><span class="enter">Read the contracts paper<span>↗</span></span></a><a class="card" href="#review"><span class="stage">03 · Human oversight</span><h3>Audit the decision</h3><p class="description">Trace a recommendation back to its sources. Separate calculations from AI interpretation and identify the person who can approve, challenge or reject it.</p><span class="enter">Try the review exercise<span>↓</span></span></a>
+</div></section>
+<section class="study wrap" id="markets"><h2>Five markets, five system designs</h2><p>Start with the paper, then open the notebook in Colab. As you move between markets, identify which controls you can reuse and which assumptions you need to change.</p>
+<article><div><span class="stage">Chapter 2</span><h3>Equities</h3></div><div><p>A company reports strong earnings, but its guidance weakens. Separate the numbers from the narrative and record how conflicting evidence affects the recommendation.</p><nav class="links" aria-label="Equities resources"><a href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/EQUITIES.pdf">Paper ↗</a><a href="https://colab.research.google.com/github/alexdibol/algo_systems_handbook/blob/main/notebooks/EQUITIES.ipynb">Open in Colab ↗</a><a href="https://drive.google.com/file/d/1BHOMiPLQkS7AwhV-60copCt8KfE5SeAH/view?usp=sharing">Slides</a><a href="https://drive.google.com/file/d/1M6A3tMxuNIfN83dV1AWjMHJbHx66dpjT/view?usp=sharing">Podcast</a><a href="https://drive.google.com/file/d/1lUK_aeAChxEdfppJVjS-CEh2ZT8gNs1Q/view?usp=sharing">Video</a></nav></div></article>
+<article><div><span class="stage">Chapter 3</span><h3>Oil futures</h3></div><div><p>Spot oil rises while the futures curve steepens. Compare contract maturities and roll costs before deciding what a long position would earn.</p><nav class="links" aria-label="Oil futures resources"><a href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/OIL.pdf">Paper ↗</a><a href="https://colab.research.google.com/github/alexdibol/algo_systems_handbook/blob/main/notebooks/OIL.ipynb">Open in Colab ↗</a><a href="https://drive.google.com/file/d/1O8tNedZokTfcHATeoLGI0f8F0Z-n_aNo/view?usp=sharing">Slides</a><a href="https://drive.google.com/file/d/1eNE9uJRCZ8pMm8R9y6a40cSsut5kTn9p/view?usp=sharing">Podcast</a><a href="https://drive.google.com/file/d/1ibeArs9MQV2WnKg8I00oCs1DtBenQuHQ/view?usp=sharing">Video</a></nav></div></article>
+<article><div><span class="stage">Chapter 4</span><h3>FX carry</h3></div><div><p>A currency offers a tempting yield advantage. Stress the funding leg and ask when exchange-rate losses could overwhelm the carry.</p><nav class="links" aria-label="FX carry resources"><a href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/FX.pdf">Paper ↗</a><a href="https://colab.research.google.com/github/alexdibol/algo_systems_handbook/blob/main/notebooks/FX.ipynb">Open in Colab ↗</a><a href="https://drive.google.com/file/d/1dw3KMhX_JlHCwEt3RriYK9d7oGnZVM3P/view?usp=sharing">Slides</a><a href="https://drive.google.com/file/d/1GYCH-DYeUfaDfkN6IkSAlxPC4qje6E6K/view?usp=sharing">Podcast</a><a href="https://drive.google.com/file/d/1fmq2PrxLiiuEFQbRr9OYA_YEUPpREeaj/view?usp=drive_link">Video</a></nav></div></article>
+<article><div><span class="stage">Chapter 5</span><h3>Credit spreads</h3></div><div><p>A bond spread widens. What evidence would distinguish deteriorating credit quality from a temporary loss of liquidity?</p><nav class="links" aria-label="Credit spreads resources"><a href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/CREDIT.pdf">Paper ↗</a><a href="https://colab.research.google.com/github/alexdibol/algo_systems_handbook/blob/main/notebooks/CREDIT.ipynb">Open in Colab ↗</a><a href="https://drive.google.com/file/d/1mYarpze7XsJD9mDd-cm70fqlyE_4nitL/view?usp=sharing">Slides</a><a href="https://drive.google.com/file/d/1DdvXBEjB5NH7-6as4YBKtH9fmvnnpBb_/view?usp=sharing">Podcast</a><a href="https://drive.google.com/file/d/1UnbKEsxkKwq8zTBE8JZhElQmuRSl7YxN/view?usp=sharing">Video</a></nav></div></article>
+<article><div><span class="stage">Chapter 6</span><h3>Volatility and the Greeks</h3></div><div><p>A delta-neutral position still carries risk. Shock the underlying price and implied volatility, then inspect gamma and vega before approving the hedge.</p><nav class="links" aria-label="Volatility and the Greeks resources"><a href="https://github.com/alexdibol/algo_systems_handbook/blob/main/papers/VOLATILITY.pdf">Paper ↗</a><a href="https://colab.research.google.com/github/alexdibol/algo_systems_handbook/blob/main/notebooks/VOLATILITY.ipynb">Open in Colab ↗</a><a href="https://drive.google.com/file/d/1l4uXwaH3sxldFCFmQaJQmQbRU-wxPETF/view?usp=sharing">Slides</a><a href="https://drive.google.com/file/d/1vaoBKvTzYFIRb_EgFw5QuRJF-GAjvluJ/view?usp=sharing">Podcast</a><a href="https://drive.google.com/file/d/1yZ4J_-ksTT_fiy7pEHu_LG6X9TRtubWy/view?usp=sharing">Video</a></nav></div></article>
+</section>
+<section class="wrap study" id="review"><h2>Would you approve the trade?</h2><p>Pick one notebook and mark a critical input as stale. Run the analysis again. Does the system stop, flag the problem for review or silently proceed? Write a short committee memo naming the affected input, the rule that should apply and the evidence needed to resume trading.</p></section>
+<section class="wrap bridge"><h2>Algo Trading Labs</h2><div><p>In Systems, you design the controls around a decision. In the companion Labs, you can test a strategy in Colab and examine how its QuantConnect implementation handles orders, costs and risk.</p><a href="https://alexdibol.github.io/algo_lab/">Explore Algo Trading Labs ↗</a></div></section>
+<section class="disclosure"><div class="wrap"><h2>Authorship, disclosure and accountability</h2>
+<p><strong>AI assistance.</strong> Generative AI assisted with drafting, coding and editing. Alejandro Reynoso retains editorial control and full responsibility for the design, pedagogical intent, methodology and final content of these materials.</p>
+<p><strong>Educational use.</strong> The examples may use simulated data and simplified assumptions. They are for teaching and research only and do not constitute investment advice. Validate all results independently before relying on them.</p></div></section></main>
+<footer><div class="wrap">Copyright © 2026 Alejandro Reynoso · AI for Finance Lab · <a href="https://github.com/alexdibol/algo_systems_handbook">GitHub repository</a> · <a href="https://github.com/alexdibol/algo_systems_handbook#license">MIT License</a></div></footer></body></html>
